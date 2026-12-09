@@ -1,0 +1,5 @@
+
+-- AWE: Create Synonym
+
+CREATE SYNONYM SONGS
+FOR MUSIC;
